@@ -2,7 +2,7 @@
 #
 # .github/workflows/ci.yml runs every check as a hard failure on pull requests
 # that change the dependency set. .github/workflows/advisories.yml repeats the
-# advisories check weekly, for advisories published after a merge.
+# advisories check daily and opens an issue for what was published after a merge.
 
 [graph]
 all-features = true
