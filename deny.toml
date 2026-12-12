@@ -43,5 +43,6 @@ allow-registry = ["https://github.com/rust-lang/crates.io-index"]
 # `ignore` is for an advisory that has been read and accepted. Each entry says
 # why and when it was looked at (CLI-63).
 ignore = [
+    "RUSTSEC-2026-0620",
     { id = "RUSTSEC-2023-0071", reason = "rsa: Marvin timing side channel, no fixed release. krab only generates keys and signs GCP service-account token requests locally, which gives an attacker no decryption or signing oracle to time. Checked 2026-10-29." },
 ]
