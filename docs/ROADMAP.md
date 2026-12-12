@@ -40,4 +40,3 @@ Parity check after engine changes: `krab compile --force` in the
 inventory repo, then `git status compiled` must be clean. The reference
 implementation is the Python kapitan (a PEX; run scripts with
 `PEX_INTERPRETER=1`).
-[broken](https://github.com/Moep90/krab/blob/main/does-not-exist.md)
